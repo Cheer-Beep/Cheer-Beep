@@ -1,50 +1,46 @@
-![Cheer_ · 袁鑫，AI Agent 与后端开发。淡紫色粒子在深色背景中聚成一个结，向右逐渐散开。](./assets/latent-field.webp)
+<div align="center">
 
-我是**袁鑫**，TUTE 本科生，写 Python 后端，关注 AI Agent。我对模型开口之前发生的事更感兴趣：它看到了哪些上下文，为什么选择调用工具，又是怎样选出下一个词的？
+<h1><img src="./assets/agent.svg" width="44" height="36" alt="" align="middle"> 袁鑫 · Cheer</h1>
 
-[联系我 · xiny_6502@outlook.com](mailto:xiny_6502@outlook.com)
+我做 **AI Agent 和后端开发**，关注知识检索、工具调用，以及多步任务里的状态管理。
 
-## 下一个字
+<p><samp><a href="#agent-与检索">Agent</a> &nbsp;/&nbsp; <a href="#语言与后端">后端</a> &nbsp;/&nbsp; <a href="#工程环境">工程环境</a> &nbsp;/&nbsp; <a href="mailto:xiny_6502@outlook.com" title="xiny_6502@outlook.com">给我写信 ↗</a></samp></p>
 
-> 窗外下起了 **▍**
+</div>
 
-假设只剩三个候选字：**雨、雪、光**。给它们固定的分数 `2 / 1 / 0`，选一个采样温度，看看下一场「光」的概率有多大。
+## 技术栈
 
-<details>
-<summary><code>T = 0.3</code>　冷</summary>
+### Agent 与检索
 
-```text
-雨  ███████████████████▎  96.44%
-雪  ▋                      3.44%
-光  ▏                      0.12%
-```
+用 LangGraph 编排多步任务，通过 MCP 接入工具，用 Milvus 做 RAG 的向量检索。
 
-几乎每次都是「窗外下起了雨」。要碰到一次「光」，平均得采样八百多次。
+<p>
+  <a href="https://docs.langchain.com/oss/python/langchain/overview" title="LangChain · 模型与工具集成"><img src="./assets/stack/langchain.svg" alt="LangChain" width="92" height="76"></a>
+  <a href="https://docs.langchain.com/oss/python/langgraph/overview" title="LangGraph · 有状态的 Agent 工作流"><img src="./assets/stack/langgraph.svg" alt="LangGraph" width="92" height="76"></a>
+  <a href="https://modelcontextprotocol.io/docs/getting-started/intro" title="MCP · 模型上下文协议"><img src="./assets/stack/mcp.svg" alt="MCP" width="92" height="76"></a>
+  <a href="https://milvus.io/docs" title="Milvus · 向量数据库"><img src="./assets/stack/milvus.svg" alt="Milvus" width="92" height="76"></a>
+  <a href="https://docs.ollama.com/" title="Ollama · 本地模型推理"><img src="./assets/stack/ollama.svg" alt="Ollama" width="92" height="76"></a>
+  <a href="https://www.coze.cn/open/docs" title="Coze · 智能体与工作流"><img src="./assets/stack/coze.svg" alt="Coze" width="92" height="76"></a>
+</p>
 
-</details>
+### 语言与后端
 
-<details>
-<summary><code>T = 1.0</code>　常温</summary>
+主力语言是 Python，用 FastAPI 写接口，MySQL 存业务数据，也用 Java 和 C。
 
-```text
-雨  █████████████▎        66.52%
-雪  ████▉                 24.47%
-光  █▊                     9.00%
-```
+<p>
+  <a href="https://docs.python.org/zh-cn/3/" title="Python · Python 文档"><img src="./assets/stack/python.svg" alt="Python" width="92" height="76"></a>
+  <a href="https://dev.java/learn/" title="Java · Java 开发"><img src="./assets/stack/java.svg" alt="Java" width="92" height="76"></a>
+  <a href="https://www.c-language.org/" title="C · C 语言"><img src="./assets/stack/c.svg" alt="C" width="92" height="76"></a>
+  <a href="https://fastapi.tiangolo.com/zh/" title="FastAPI · Python API 框架"><img src="./assets/stack/fastapi.svg" alt="FastAPI" width="92" height="76"></a>
+  <a href="https://dev.mysql.com/doc/" title="MySQL · 关系型数据库"><img src="./assets/stack/mysql.svg" alt="MySQL" width="92" height="76"></a>
+</p>
 
-「雨」仍然最常见，但差不多每十一次，就有一次「窗外下起了光」。
+### 工程环境
 
-</details>
+在 Linux 上开发和调试，用 Git 管理改动，用 Docker 打包服务。
 
-<details>
-<summary><code>T = 2.0</code>　热</summary>
-
-```text
-雨  ██████████▏           50.65%
-雪  ██████▏               30.72%
-光  ███▋                  18.63%
-```
-
-「雨」依然排第一，「光」却已经接近五分之一。温度改变的是三个字被抽中的机会。
-
-</details>
+<p>
+  <a href="https://www.kernel.org/" title="Linux · Linux 内核"><img src="./assets/stack/linux.svg" alt="Linux" width="92" height="76"></a>
+  <a href="https://git-scm.com/doc" title="Git · 版本控制"><img src="./assets/stack/git.svg" alt="Git" width="92" height="76"></a>
+  <a href="https://docs.docker.com/" title="Docker · 容器与部署"><img src="./assets/stack/docker.svg" alt="Docker" width="92" height="76"></a>
+</p>
