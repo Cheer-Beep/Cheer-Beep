@@ -1,89 +1,48 @@
-<div align="center">
+![Cheer · 袁鑫，茶园梯田与落日](./assets/cheer-cover.svg)
 
-# 👋 你好，我是袁鑫 
+# 你好，我是袁鑫。
 
-<a href="https://github.com/Cheer-Beep">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=000000&center=true&vCenter=true&width=600&lines=AI+Agent+Developer;Backend+Engineer;Visual+Creator;Undergraduate+@+TUTE" alt="Typing SVG" />
-</a>
+我在 TUTE 读本科，做 AI Agent 和后端开发，也喜欢摄影和剪片。喝茶时会琢磨水温和出汤时间，剪片时想让电脑帮忙挑镜头。这两件小事，后来都成了这里的项目。
 
-<img src="https://komarev.com/ghpvc/?username=Cheer-Beep&label=Profile%20Views&color=000000&style=flat-square" alt="Visitor Count" />
+[给我写邮件](mailto:xiny_6502@outlook.com) · [浏览全部仓库](https://github.com/Cheer-Beep?tab=repositories)
 
-</div>
-🐍 Code Eater
+## 作品选集
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cheer-Beep/Cheer-Beep/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cheer-Beep/Cheer-Beep/output/github-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Cheer-Beep/Cheer-Beep/output/github-snake.svg">
-  </picture>
-</div>
+### [茶语 TeaWhisper](https://github.com/Cheer-Beep/Tea_rag_agent)
 
----
+一个可以在茶桌边用的 AI 助手。选茶、冲泡、记下这一杯的口感，都可以和它聊。
 
-### 👨‍💻 关于我 | About Me
+<details>
+<summary>手边只有玻璃杯，龙井该怎么泡？</summary>
 
-- 💡 **专注领域**：**AI Agent** 和大模型应用落地。
-- 📫 **联系方式**：xiny_6502@outlook.com
+茶语会根据茶名和器具查茶知识库，把建议写成能直接照做的三个参数：水温、投茶量、出汤时间。喝完再告诉它茶汤的香气和滋味，它还能帮你整理成品鉴笔记。
 
----
+用到的工具有 LangGraph、FastAPI 和 ChromaDB。
 
-### 🛠️ 技术栈 | Tech Stack
+</details>
 
-<div align="center">
-  <h4>核心开发与工具 / Core & Tools</h4>
-  <img src="https://skillicons.dev/icons?i=py,java,c,mysql,linux,fastapi,git,docker" />
-</div>
+### [RAG MCP Server](https://github.com/Cheer-Beep/rag_mcp_server)
 
-<br/>
+把自己的文档接入支持 MCP 的 AI 工具。每个检索结果都带上原文出处，方便边读边核对。
 
-<div align="center">
-  <h4>AI 与大模型生态 / AI & Agent Ecosystem</h4>
-  <p>
-    <img src="https://img.shields.io/badge/LangChain-white?style=for-the-badge&logo=langchain&logoColor=black" />
-    <img src="https://img.shields.io/badge/LangGraph-white?style=for-the-badge&logo=langchain&logoColor=black" />
-    <img src="https://img.shields.io/badge/RAG_Agent-black?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Ollama-white?style=for-the-badge&logo=ollama&logoColor=black" />
-    <img src="https://img.shields.io/badge/VectorStores-Milvus-black?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Coze-ByteDance-blue?style=for-the-badge" />
-  </p>
-</div>
+<details>
+<summary>搜“蜜兰香”时，怎么让原文里的这个词排到前面？</summary>
 
----
+服务同时跑两路检索。BM25 找到确实写着“蜜兰香”的段落，向量检索补上措辞不同但意思接近的内容，再把两份排名合并。最后由 CrossEncoder 逐段对照问题，给候选结果重新排序。
 
-### 📊 GitHub 动态雷达 | GitHub Stats
+</details>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Cheer-Beep&theme=transparent&area=true&hide_border=true&v=1" alt="Activity Graph" width="85%" />
-</div>
+### [视频素材切分与打标](https://github.com/Cheer-Beep/WorkFlow_mvp)
 
-<br/>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cheer-Beep&theme=transparent&hide_border=true&v=1" height="160" />
+把长视频整理成带描述和标签的独立镜头，给后续挑片和剪辑做准备。
 
-</div>
+<details>
+<summary>为什么视频不能只按画面转场来切？</summary>
 
+画面可能在一句口播中间切走。这个原型把语音断句和场景检测得到的时间点放在一起决定切点，再用 FFmpeg 切出片段。遇到没有人声的素材，就只看画面。最后由 Qwen-VL 给清晰的镜头打标签。
 
+</details>
 
----
+## 工作台之外
 
-
-### 🏖️ 爱好与生活 | Life & Interests
-
-
-<br/>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/摄影_Photography-000000?style=flat-square&logo=icloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/剪映_Video_Editing-EE2C5B?style=flat-square&logo=tiktok&logoColor=white" />
-  <img src="https://img.shields.io/badge/漫威_Marvel-E23636?style=flat-square&logo=marvel&logoColor=white" />
-  <img src="https://img.shields.io/badge/乒乓球_PingPong-F5A623?style=flat-square" />
-  <img src="https://img.shields.io/badge/游泳_Swimming-0088CC?style=flat-square" />
-  <img src="https://img.shields.io/badge/喝茶_Tea-4CAF50?style=flat-square" />
-  <img src="https://img.shields.io/badge/音乐_Music-1DB954?style=flat-square&logo=spotify&logoColor=white" />
-  <img src="https://img.shields.io/badge/烹饪_Cooking-FF6F00?style=flat-square" />
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=80&section=footer" width="100%"/>
+相机、剪映和茶具是我的另一套工具。也喜欢打乒乓球、游泳、听歌、看漫威，偶尔下厨。欢迎来信聊 Agent、交换片单，或推荐一款茶。
