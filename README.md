@@ -2,7 +2,7 @@
 
 <h1><img src="./assets/agent.svg" width="44" height="36" alt="" align="middle"> 袁鑫 · Cheer</h1>
 
-我做 **AI Agent 和后端开发**，关注知识检索、工具调用，以及多步任务里的状态管理。
+**AI Agent 和后端开发**，关注知识检索、工具调用，以及多步任务里的状态管理。
 
 <p><samp><a href="#agent-与检索">Agent</a> &nbsp;/&nbsp; <a href="#语言与后端">后端</a> &nbsp;/&nbsp; <a href="#工程环境">工程环境</a> &nbsp;/&nbsp; <a href="mailto:xiny_6502@outlook.com" title="xiny_6502@outlook.com">给我写信 ↗</a></samp></p>
 
